@@ -4,3 +4,6 @@
 
 ### Kehitetty 16/12/2026
 
+## Pages-Linkki: https://eliaslunden-tivi.github.io/Hevoskynt-kisat.fi-Arkisto/
+
+
